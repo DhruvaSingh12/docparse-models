@@ -1,0 +1,77 @@
+{
+  "method": "weighted_boxes_fusion",
+  "validation_selection_metric": "mAP50-95",
+  "variant": "equal",
+  "model_weights": {
+    "faster_rcnn": 0.5,
+    "yolo": 0.5
+  },
+  "iou_threshold": 0.55,
+  "confidence_candidate_floor": 0.001,
+  "validation_metrics": {
+    "images": 285,
+    "instances": 2277,
+    "precision_at_50": 0.9840781256311409,
+    "recall_at_50": 0.9846332394591175,
+    "map50": 0.9901058499601842,
+    "map50_95": 0.8896910679958572,
+    "per_class": {
+      "date_of_reciept": {
+        "instances": 284,
+        "precision_at_50": 0.9929824561403509,
+        "recall_at_50": 0.9964788732394366,
+        "ap50": 0.999228404872669,
+        "ap50_95": 0.904861016263167
+      },
+      "gstin": {
+        "instances": 283,
+        "precision_at_50": 0.9823321554770318,
+        "recall_at_50": 0.9823321554770318,
+        "ap50": 0.988718412829952,
+        "ap50_95": 0.8774873388647743
+      },
+      "invoice_no": {
+        "instances": 284,
+        "precision_at_50": 0.9859649122807017,
+        "recall_at_50": 0.9894366197183099,
+        "ap50": 0.9814569020380427,
+        "ap50_95": 0.8816392943123447
+      },
+      "mobile_no": {
+        "instances": 285,
+        "precision_at_50": 0.9598540145985401,
+        "recall_at_50": 0.9228070175438596,
+        "ap50": 0.9636485267908416,
+        "ap50_95": 0.8142712521225619
+      },
+      "product_table": {
+        "instances": 285,
+        "precision_at_50": 0.9895833333333334,
+        "recall_at_50": 1.0,
+        "ap50": 0.9994114796094993,
+        "ap50_95": 0.9660914277327329
+      },
+      "store_address": {
+        "instances": 284,
+        "precision_at_50": 0.9826989619377162,
+        "recall_at_50": 1.0,
+        "ap50": 0.9996176042004261,
+        "ap50_95": 0.8560830630324732
+      },
+      "store_name": {
+        "instances": 290,
+        "precision_at_50": 0.9863013698630136,
+        "recall_at_50": 0.993103448275862,
+        "ap50": 0.9899619703349644,
+        "ap50_95": 0.8987962470153962
+      },
+      "total_amount": {
+        "instances": 282,
+        "precision_at_50": 0.9929078014184397,
+        "recall_at_50": 0.9929078014184397,
+        "ap50": 0.998803499005079,
+        "ap50_95": 0.9182989046234074
+      }
+    }
+  }
+}

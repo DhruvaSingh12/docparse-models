@@ -1,0 +1,4 @@
+# Install into the existing CUDA PyTorch environment used for the cached baseline.
+# Torch and TorchVision are supplied by that environment (2.6.0+cu124 / 0.21.0+cu124).
+transformers==5.27.0
+timm==1.0.32

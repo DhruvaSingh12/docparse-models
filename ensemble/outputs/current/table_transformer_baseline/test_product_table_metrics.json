@@ -1,0 +1,98 @@
+{
+  "baseline": "Microsoft Table Transformer detection",
+  "scope": "product_table localization only; not comparable to eight-class invoice detection",
+  "pretraining_domain": "PubTables-1M table detection",
+  "split": "test",
+  "images": 335,
+  "ground_truth_class": "product_table",
+  "prediction_label_mapping": {
+    "table": "product_table",
+    "table rotated": "product_table"
+  },
+  "prediction_threshold_for_ap": 0.0,
+  "operating_point_confidence_threshold": 0.5,
+  "iou_threshold_for_operating_point": 0.5,
+  "iou_thresholds_for_map": [
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "warmup_images": 5,
+  "latency_seconds_including_image_conversion_and_processor": {
+    "mean": 0.16093340363636482,
+    "median": 0.15339210000001913,
+    "p90": 0.19966458000053536,
+    "p95": 0.2117718049996256,
+    "images_per_second": 6.213750392426536
+  },
+  "environment": {
+    "python": "3.12.8",
+    "torch": "2.6.0+cu124",
+    "torchvision": "0.21.0+cu124",
+    "transformers": "5.27.0",
+    "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "cuda": "12.4",
+    "timm": "1.0.32"
+  },
+  "checkpoint_sha256": "8f1aa73170102c038d40155e2734b343bf07e0fe12594228a8590943b01dccf7",
+  "model_metrics": {
+    "images": 335,
+    "instances": 342,
+    "precision_at_50": 0.6120906801007556,
+    "recall_at_50": 0.7105263157894737,
+    "map50": 0.7167579638310598,
+    "map50_95": 0.3198473257980152,
+    "per_class": {
+      "product_table": {
+        "instances": 342,
+        "precision_at_50": 0.6120906801007556,
+        "recall_at_50": 0.7105263157894737,
+        "ap50": 0.7167579638310598,
+        "ap50_95": 0.3198473257980152
+      }
+    }
+  },
+  "source_metrics": {
+    "archived": {
+      "images": 60,
+      "instances": 67,
+      "precision_at_50": 0.043478260869565216,
+      "recall_at_50": 0.029850746268656716,
+      "map50": 0.02923754525319956,
+      "map50_95": 0.00791229235148609,
+      "per_class": {
+        "product_table": {
+          "instances": 67,
+          "precision_at_50": 0.043478260869565216,
+          "recall_at_50": 0.029850746268656716,
+          "ap50": 0.02923754525319956,
+          "ap50_95": 0.00791229235148609
+        }
+      }
+    },
+    "synthetic": {
+      "images": 275,
+      "instances": 275,
+      "precision_at_50": 0.6866096866096866,
+      "recall_at_50": 0.8763636363636363,
+      "map50": 0.8936553140618068,
+      "map50_95": 0.4083642459623735,
+      "per_class": {
+        "product_table": {
+          "instances": 275,
+          "precision_at_50": 0.6866096866096866,
+          "recall_at_50": 0.8763636363636363,
+          "ap50": 0.8936553140618068,
+          "ap50_95": 0.4083642459623735
+        }
+      }
+    }
+  }
+}

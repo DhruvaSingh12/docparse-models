@@ -1,13 +1,22 @@
 import numpy as np
-from ultralytics.models import YOLO
+import torch
+from ultralytics import YOLO
 import cv2
+
+try:
+    from . import config
+except ImportError:
+    import config
 
 class YOLOWrapper:   
     def __init__(self, weights_path, device='cuda'):
-        self.device = device
+        self.device = device if device != 'cuda' or torch.cuda.is_available() else 'cpu'
         self.model = YOLO(weights_path)
-        if device == 'cuda':
-            self.model.to('cuda')
+        self.model.to(self.device)
+        names = self.model.names
+        ordered_names = [names[index] for index in range(len(names))]
+        if ordered_names != config.CLASS_NAMES:
+            raise ValueError(f"YOLO class order does not match ensemble classes: {ordered_names}")
         
         print(f"YOLO v11n loaded on {self.device}")
     
@@ -26,7 +35,7 @@ class YOLOWrapper:
             labels = results.boxes.cls.cpu().numpy().astype(int)  # type: ignore
             scores = results.boxes.conf.cpu().numpy()  # type: ignore
         else:
-            boxes = np.array([])
+            boxes = np.empty((0, 4), dtype=np.float32)
             labels = np.array([])
             scores = np.array([])
         labels = labels + 1
@@ -55,7 +64,7 @@ class YOLOWrapper:
                 labels = result.boxes.cls.cpu().numpy().astype(int)  # type: ignore
                 scores = result.boxes.conf.cpu().numpy()  # type: ignore
             else:
-                boxes = np.array([])
+                boxes = np.empty((0, 4), dtype=np.float32)
                 labels = np.array([])
                 scores = np.array([])
             labels = labels + 1

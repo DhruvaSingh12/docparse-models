@@ -5,7 +5,12 @@ import glob
 from pathlib import Path
 import json
 import time
-from wbf_ensemble import WBFEnsemble
+try:
+    from . import config
+    from .wbf_ensemble import WBFEnsemble
+except ImportError:
+    import config
+    from wbf_ensemble import WBFEnsemble
 
 def run_inference_on_image(ensemble, image_path, output_dir, visualize=True):
     print(f"\nProcessing: {image_path}")
@@ -124,8 +129,8 @@ def main():
     parser.add_argument(
         '--output',
         type=str,
-        default='outputs',
-        help='Directory to save results (default: outputs)'
+        default=str(config.OUTPUT_DIR / 'predictions'),
+        help='Directory to save results'
     )
     parser.add_argument(
         '--confidence',
@@ -136,8 +141,8 @@ def main():
     parser.add_argument(
         '--iou',
         type=float,
-        default=0.5,
-        help='IoU threshold for WBF (default: 0.5)'
+        default=None,
+        help='Override the validation-selected WBF IoU threshold'
     )
     parser.add_argument(
         '--device',
@@ -161,7 +166,8 @@ def main():
     print("Initializing ensemble model...")
     ensemble = WBFEnsemble(
         device=args.device,
-        confidence_threshold=args.confidence
+        confidence_threshold=args.confidence,
+        iou_threshold=args.iou,
     )
     
     # Run inference

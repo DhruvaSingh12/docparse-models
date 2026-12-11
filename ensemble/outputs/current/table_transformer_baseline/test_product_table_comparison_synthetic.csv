@@ -1,0 +1,9 @@
+dataset,model,class_name,images,instances,precision@0.5,recall@0.5,F1@0.5,mAP50,mAP50-95
+test_synthetic,microsoft_table_transformer,all,275,275,0.6866096866096866,0.8763636363636363,0.7699680511182109,0.8936553140618068,0.4083642459623735
+test_synthetic,microsoft_table_transformer,product_table,,275,0.6866096866096866,0.8763636363636363,0.7699680511182109,0.8936553140618068,0.4083642459623735
+test_synthetic,faster_rcnn,all,275,275,1.0,1.0,1.0,1.0,0.9951174505662909
+test_synthetic,faster_rcnn,product_table,,275,1.0,1.0,1.0,1.0,0.9951174505662909
+test_synthetic,yolo,all,275,275,1.0,1.0,1.0,1.0,1.0
+test_synthetic,yolo,product_table,,275,1.0,1.0,1.0,1.0,1.0
+test_synthetic,wbf_selected,all,275,275,1.0,1.0,1.0,1.0,0.9989450945094509
+test_synthetic,wbf_selected,product_table,,275,1.0,1.0,1.0,1.0,0.9989450945094509

@@ -1,6 +1,6 @@
-train: F:/Projects/docparse/backend/dataset/train/images
-val: F:/Projects/docparse/backend/dataset/valid/images
-test: F:/Projects/docparse/backend/dataset/test/images
+train: ../../data/data/train/images
+val: ../../data/data/valid/images
+test: ../../data/data/test/images
 
 nc: 8
 names: ['date_of_reciept', 'gstin', 'invoice_no', 'mobile_no', 'product_table', 'store_address', 'store_name', 'total_amount']

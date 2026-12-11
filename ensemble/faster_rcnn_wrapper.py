@@ -20,7 +20,14 @@ class FasterRCNNWrapper:
     
     def _load_model(self, weights_path):
         # Create model
-        model = fasterrcnn_resnet50_fpn(weights=None)
+        model = fasterrcnn_resnet50_fpn(
+            weights=None,
+            weights_backbone=None,
+            min_size=640,
+            max_size=1024,
+        )
+        # Keep low-confidence candidates available for score-ranked AP evaluation.
+        model.roi_heads.score_thresh = 0.001
         
         # Replace the classifier head
         in_features = model.roi_heads.box_predictor.cls_score.in_features
@@ -45,7 +52,7 @@ class FasterRCNNWrapper:
     
     def preprocess(self, image):
         if isinstance(image, np.ndarray):
-            rgb_image = image[:, :, ::-1]
+            rgb_image = np.ascontiguousarray(image[:, :, ::-1])
             image = Image.fromarray(rgb_image)
         transform = T.Compose([
             T.ToTensor(),
@@ -59,7 +66,7 @@ class FasterRCNNWrapper:
         img_tensor = self.preprocess(image).to(self.device)
         
         # Inference
-        with torch.no_grad():
+        with torch.inference_mode():
             predictions = self.model([img_tensor])[0]
         
         # Filter by confidence
@@ -80,7 +87,7 @@ class FasterRCNNWrapper:
         img_tensors = [self.preprocess(img).to(self.device) for img in images]
         
         # Inference
-        with torch.no_grad():
+        with torch.inference_mode():
             predictions = self.model(img_tensors)
         
         # Filter and format results

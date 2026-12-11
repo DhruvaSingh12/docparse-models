@@ -1,9 +1,9 @@
 Class Name,Total Count,Training Count,Validation Count,Test Count
-store_name,455,322,65,68
-product_table,435,307,60,68
-date_of_reciept,390,273,59,58
-invoice_no,388,271,59,58
-store_address,384,267,59,58
-gstin,383,268,58,57
-total_amount,381,266,57,58
-mobile_no,374,257,60,57
+store_name,3122,2489,290,343
+product_table,3093,2465,285,343
+date_of_reciept,2991,2374,284,333
+invoice_no,2987,2370,284,333
+store_address,2977,2360,284,333
+gstin,2981,2366,283,332
+total_amount,2966,2351,282,333
+mobile_no,2946,2329,285,332

@@ -1,0 +1,200 @@
+{
+  "faster_rcnn": {
+    "images": 275,
+    "instances": 2200,
+    "precision_at_50": 0.9973020882032102,
+    "recall_at_50": 1.0,
+    "map50": 0.9999955158559335,
+    "map50_95": 0.912664069519106,
+    "per_class": {
+      "date_of_reciept": {
+        "instances": 275,
+        "precision_at_50": 1.0,
+        "recall_at_50": 1.0,
+        "ap50": 1.0,
+        "ap50_95": 0.929667521463738
+      },
+      "gstin": {
+        "instances": 275,
+        "precision_at_50": 1.0,
+        "recall_at_50": 1.0,
+        "ap50": 1.0,
+        "ap50_95": 0.8998637354465624
+      },
+      "invoice_no": {
+        "instances": 275,
+        "precision_at_50": 1.0,
+        "recall_at_50": 1.0,
+        "ap50": 1.0,
+        "ap50_95": 0.9175431690277398
+      },
+      "mobile_no": {
+        "instances": 275,
+        "precision_at_50": 1.0,
+        "recall_at_50": 1.0,
+        "ap50": 1.0,
+        "ap50_95": 0.883943690681083
+      },
+      "product_table": {
+        "instances": 275,
+        "precision_at_50": 1.0,
+        "recall_at_50": 1.0,
+        "ap50": 1.0,
+        "ap50_95": 0.9951174505662909
+      },
+      "store_address": {
+        "instances": 275,
+        "precision_at_50": 0.9963768115942029,
+        "recall_at_50": 1.0,
+        "ap50": 1.0,
+        "ap50_95": 0.8263103685279697
+      },
+      "store_name": {
+        "instances": 275,
+        "precision_at_50": 0.985663082437276,
+        "recall_at_50": 1.0,
+        "ap50": 0.9999641268474674,
+        "ap50_95": 0.9041183428281456
+      },
+      "total_amount": {
+        "instances": 275,
+        "precision_at_50": 0.9963768115942029,
+        "recall_at_50": 1.0,
+        "ap50": 1.0,
+        "ap50_95": 0.9447482776113176
+      }
+    }
+  },
+  "yolo": {
+    "images": 275,
+    "instances": 2200,
+    "precision_at_50": 0.9986057949541096,
+    "recall_at_50": 0.9936363636363637,
+    "map50": 0.9973885783955575,
+    "map50_95": 0.9038766286272254,
+    "per_class": {
+      "date_of_reciept": {
+        "instances": 275,
+        "precision_at_50": 1.0,
+        "recall_at_50": 1.0,
+        "ap50": 1.0,
+        "ap50_95": 0.9034626271903285
+      },
+      "gstin": {
+        "instances": 275,
+        "precision_at_50": 1.0,
+        "recall_at_50": 0.9963636363636363,
+        "ap50": 1.0,
+        "ap50_95": 0.8933607618044264
+      },
+      "invoice_no": {
+        "instances": 275,
+        "precision_at_50": 1.0,
+        "recall_at_50": 1.0,
+        "ap50": 1.0,
+        "ap50_95": 0.8835558597185698
+      },
+      "mobile_no": {
+        "instances": 275,
+        "precision_at_50": 0.9925093632958801,
+        "recall_at_50": 0.9636363636363636,
+        "ap50": 0.9794643172367852,
+        "ap50_95": 0.8520543090284519
+      },
+      "product_table": {
+        "instances": 275,
+        "precision_at_50": 1.0,
+        "recall_at_50": 1.0,
+        "ap50": 1.0,
+        "ap50_95": 1.0
+      },
+      "store_address": {
+        "instances": 275,
+        "precision_at_50": 0.9963369963369964,
+        "recall_at_50": 0.9890909090909091,
+        "ap50": 0.9996443099276746,
+        "ap50_95": 0.8460191858244445
+      },
+      "store_name": {
+        "instances": 275,
+        "precision_at_50": 1.0,
+        "recall_at_50": 1.0,
+        "ap50": 1.0,
+        "ap50_95": 0.9109629595071518
+      },
+      "total_amount": {
+        "instances": 275,
+        "precision_at_50": 1.0,
+        "recall_at_50": 1.0,
+        "ap50": 1.0,
+        "ap50_95": 0.9415973259444307
+      }
+    }
+  },
+  "wbf_selected": {
+    "images": 275,
+    "instances": 2200,
+    "precision_at_50": 0.9955035388148132,
+    "recall_at_50": 1.0,
+    "map50": 0.9995292453471184,
+    "map50_95": 0.937193506927963,
+    "per_class": {
+      "date_of_reciept": {
+        "instances": 275,
+        "precision_at_50": 1.0,
+        "recall_at_50": 1.0,
+        "ap50": 1.0,
+        "ap50_95": 0.9463556080263242
+      },
+      "gstin": {
+        "instances": 275,
+        "precision_at_50": 1.0,
+        "recall_at_50": 1.0,
+        "ap50": 1.0,
+        "ap50_95": 0.9261570815279034
+      },
+      "invoice_no": {
+        "instances": 275,
+        "precision_at_50": 1.0,
+        "recall_at_50": 1.0,
+        "ap50": 1.0,
+        "ap50_95": 0.9274954310886778
+      },
+      "mobile_no": {
+        "instances": 275,
+        "precision_at_50": 0.9927797833935018,
+        "recall_at_50": 1.0,
+        "ap50": 1.0,
+        "ap50_95": 0.9170298386382931
+      },
+      "product_table": {
+        "instances": 275,
+        "precision_at_50": 1.0,
+        "recall_at_50": 1.0,
+        "ap50": 1.0,
+        "ap50_95": 0.9989450945094509
+      },
+      "store_address": {
+        "instances": 275,
+        "precision_at_50": 0.9892086330935251,
+        "recall_at_50": 1.0,
+        "ap50": 0.9998571511827442,
+        "ap50_95": 0.8833894221542289
+      },
+      "store_name": {
+        "instances": 275,
+        "precision_at_50": 0.985663082437276,
+        "recall_at_50": 1.0,
+        "ap50": 0.996376811594203,
+        "ap50_95": 0.9293786025314767
+      },
+      "total_amount": {
+        "instances": 275,
+        "precision_at_50": 0.9963768115942029,
+        "recall_at_50": 1.0,
+        "ap50": 1.0,
+        "ap50_95": 0.9687969769473487
+      }
+    }
+  }
+}

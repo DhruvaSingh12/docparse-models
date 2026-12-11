@@ -1,0 +1,110 @@
+{
+  "split": "test",
+  "device": "cuda",
+  "warmup_images_per_model": 5,
+  "scope": "model predict and CPU WBF only; excludes model load, image decode, OCR, persistence, and worker/queue overhead",
+  "cohorts": {
+    "all": {
+      "faster_rcnn": {
+        "count": 335,
+        "mean_seconds": 0.1667325167164115,
+        "median_seconds": 0.1696629000007306,
+        "std_seconds": 0.027489628044619133,
+        "p90_seconds": 0.1908457199997429,
+        "p95_seconds": 0.205501539999932
+      },
+      "yolo": {
+        "count": 335,
+        "mean_seconds": 0.04604519313434954,
+        "median_seconds": 0.04272670000045764,
+        "std_seconds": 0.017570016076491706,
+        "p90_seconds": 0.052853840000352655,
+        "p95_seconds": 0.05736657999996169
+      },
+      "wbf_fusion": {
+        "count": 335,
+        "mean_seconds": 0.0037491791044804313,
+        "median_seconds": 0.002396799999587529,
+        "std_seconds": 0.00399859600029923,
+        "p90_seconds": 0.008330700000078654,
+        "p95_seconds": 0.011734580000120332
+      },
+      "detectors_plus_fusion": {
+        "count": 335,
+        "mean_seconds": 0.21652688895524147,
+        "median_seconds": 0.21597339999971155,
+        "std_seconds": 0.03878928921870609,
+        "p90_seconds": 0.24333451999918906,
+        "p95_seconds": 0.26517401999981305
+      }
+    },
+    "archived": {
+      "faster_rcnn": {
+        "count": 60,
+        "mean_seconds": 0.17903438666673235,
+        "median_seconds": 0.17436330000009548,
+        "std_seconds": 0.03539188895562498,
+        "p90_seconds": 0.20861141999948815,
+        "p95_seconds": 0.2293690650002644
+      },
+      "yolo": {
+        "count": 60,
+        "mean_seconds": 0.04571845333331718,
+        "median_seconds": 0.04211799999984578,
+        "std_seconds": 0.02706744595544294,
+        "p90_seconds": 0.053098640000553136,
+        "p95_seconds": 0.060774115000731384
+      },
+      "wbf_fusion": {
+        "count": 60,
+        "mean_seconds": 0.01019755333328855,
+        "median_seconds": 0.009018099999593687,
+        "std_seconds": 0.006063482709325256,
+        "p90_seconds": 0.016675560000294357,
+        "p95_seconds": 0.02366897500055529
+      },
+      "detectors_plus_fusion": {
+        "count": 60,
+        "mean_seconds": 0.23495039333333806,
+        "median_seconds": 0.22896600000012768,
+        "std_seconds": 0.05566519215236039,
+        "p90_seconds": 0.26839970000091856,
+        "p95_seconds": 0.29764167999901464
+      }
+    },
+    "synthetic": {
+      "faster_rcnn": {
+        "count": 275,
+        "mean_seconds": 0.16404847236361422,
+        "median_seconds": 0.1690920000000915,
+        "std_seconds": 0.024719828218000162,
+        "p90_seconds": 0.18835718000027554,
+        "p95_seconds": 0.19882880999984992
+      },
+      "yolo": {
+        "count": 275,
+        "mean_seconds": 0.04611648181821114,
+        "median_seconds": 0.04290809999929479,
+        "std_seconds": 0.01478232212364758,
+        "p90_seconds": 0.05285288000031869,
+        "p95_seconds": 0.057130379999853174
+      },
+      "wbf_fusion": {
+        "count": 275,
+        "mean_seconds": 0.0023422610909222966,
+        "median_seconds": 0.002210399999967194,
+        "std_seconds": 0.0006936463382108799,
+        "p90_seconds": 0.003214779999871098,
+        "p95_seconds": 0.0035564500001783023
+      },
+      "detectors_plus_fusion": {
+        "count": 275,
+        "mean_seconds": 0.21250721527274766,
+        "median_seconds": 0.21518179999929998,
+        "std_seconds": 0.03280734903111948,
+        "p90_seconds": 0.2375737800002753,
+        "p95_seconds": 0.25789067999958204
+      }
+    }
+  }
+}

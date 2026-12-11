@@ -1,0 +1,10 @@
+dataset,class_name,images,instances,precision,recall,mAP50,mAP50-95
+test,all,335,2680,0.987202,0.970664,0.986768,0.861213
+test,date_of_reciept,333,333,0.995,0.997,1.000,0.866
+test,gstin,332,332,0.989,0.946,0.980,0.839
+test,invoice_no,333,333,0.991,0.988,0.990,0.838
+test,mobile_no,332,332,0.966,0.862,0.951,0.789
+test,product_table,335,342,0.997,0.997,1.000,0.963
+test,store_address,333,333,0.977,0.979,0.987,0.820
+test,store_name,335,342,0.983,0.997,0.987,0.878
+test,total_amount,333,333,0.998,1.000,1.000,0.897

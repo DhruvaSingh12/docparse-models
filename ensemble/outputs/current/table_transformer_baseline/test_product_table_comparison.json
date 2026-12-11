@@ -1,0 +1,217 @@
+{
+  "scope": "product_table localization only; not an eight-class comparison",
+  "split": "test",
+  "metric_method": "shared ensemble benchmark evaluator; confidence threshold 0.5; IoU operating point 0.5; AP over IoU 0.50:0.05:0.95",
+  "aggregate": {
+    "microsoft_table_transformer": {
+      "images": 335,
+      "instances": 342,
+      "precision_at_50": 0.6120906801007556,
+      "recall_at_50": 0.7105263157894737,
+      "map50": 0.7167579638310598,
+      "map50_95": 0.3198473257980152,
+      "per_class": {
+        "product_table": {
+          "instances": 342,
+          "precision_at_50": 0.6120906801007556,
+          "recall_at_50": 0.7105263157894737,
+          "ap50": 0.7167579638310598,
+          "ap50_95": 0.3198473257980152
+        }
+      }
+    },
+    "faster_rcnn": {
+      "images": 335,
+      "instances": 342,
+      "precision_at_50": 0.9941860465116279,
+      "recall_at_50": 1.0,
+      "map50": 0.9999424361040755,
+      "map50_95": 0.9572345068223781,
+      "per_class": {
+        "product_table": {
+          "instances": 342,
+          "precision_at_50": 0.9941860465116279,
+          "recall_at_50": 1.0,
+          "ap50": 0.9999424361040755,
+          "ap50_95": 0.9572345068223781
+        }
+      }
+    },
+    "yolo": {
+      "images": 335,
+      "instances": 342,
+      "precision_at_50": 1.0,
+      "recall_at_50": 0.9970760233918129,
+      "map50": 1.0,
+      "map50_95": 0.9634875142012398,
+      "per_class": {
+        "product_table": {
+          "instances": 342,
+          "precision_at_50": 1.0,
+          "recall_at_50": 0.9970760233918129,
+          "ap50": 1.0,
+          "ap50_95": 0.9634875142012398
+        }
+      }
+    },
+    "wbf_selected": {
+      "images": 335,
+      "instances": 342,
+      "precision_at_50": 0.9941860465116279,
+      "recall_at_50": 1.0,
+      "map50": 0.9990691878869898,
+      "map50_95": 0.9656579695137001,
+      "per_class": {
+        "product_table": {
+          "instances": 342,
+          "precision_at_50": 0.9941860465116279,
+          "recall_at_50": 1.0,
+          "ap50": 0.9990691878869898,
+          "ap50_95": 0.9656579695137001
+        }
+      }
+    }
+  },
+  "source_metrics": {
+    "archived": {
+      "microsoft_table_transformer": {
+        "images": 60,
+        "instances": 67,
+        "precision_at_50": 0.043478260869565216,
+        "recall_at_50": 0.029850746268656716,
+        "map50": 0.02923754525319956,
+        "map50_95": 0.00791229235148609,
+        "per_class": {
+          "product_table": {
+            "instances": 67,
+            "precision_at_50": 0.043478260869565216,
+            "recall_at_50": 0.029850746268656716,
+            "ap50": 0.02923754525319956,
+            "ap50_95": 0.00791229235148609
+          }
+        }
+      },
+      "faster_rcnn": {
+        "images": 60,
+        "instances": 67,
+        "precision_at_50": 0.9710144927536232,
+        "recall_at_50": 1.0,
+        "map50": 0.9994260295594777,
+        "map50_95": 0.7943189383340516,
+        "per_class": {
+          "product_table": {
+            "instances": 67,
+            "precision_at_50": 0.9710144927536232,
+            "recall_at_50": 1.0,
+            "ap50": 0.9994260295594777,
+            "ap50_95": 0.7943189383340516
+          }
+        }
+      },
+      "yolo": {
+        "images": 60,
+        "instances": 67,
+        "precision_at_50": 1.0,
+        "recall_at_50": 0.9850746268656716,
+        "map50": 1.0,
+        "map50_95": 0.8021972220573079,
+        "per_class": {
+          "product_table": {
+            "instances": 67,
+            "precision_at_50": 1.0,
+            "recall_at_50": 0.9850746268656716,
+            "ap50": 1.0,
+            "ap50_95": 0.8021972220573079
+          }
+        }
+      },
+      "wbf_selected": {
+        "images": 60,
+        "instances": 67,
+        "precision_at_50": 0.9710144927536232,
+        "recall_at_50": 1.0,
+        "map50": 0.9758932414980628,
+        "map50_95": 0.7918575657081428,
+        "per_class": {
+          "product_table": {
+            "instances": 67,
+            "precision_at_50": 0.9710144927536232,
+            "recall_at_50": 1.0,
+            "ap50": 0.9758932414980628,
+            "ap50_95": 0.7918575657081428
+          }
+        }
+      }
+    },
+    "synthetic": {
+      "microsoft_table_transformer": {
+        "images": 275,
+        "instances": 275,
+        "precision_at_50": 0.6866096866096866,
+        "recall_at_50": 0.8763636363636363,
+        "map50": 0.8936553140618068,
+        "map50_95": 0.4083642459623735,
+        "per_class": {
+          "product_table": {
+            "instances": 275,
+            "precision_at_50": 0.6866096866096866,
+            "recall_at_50": 0.8763636363636363,
+            "ap50": 0.8936553140618068,
+            "ap50_95": 0.4083642459623735
+          }
+        }
+      },
+      "faster_rcnn": {
+        "images": 275,
+        "instances": 275,
+        "precision_at_50": 1.0,
+        "recall_at_50": 1.0,
+        "map50": 1.0,
+        "map50_95": 0.9951174505662909,
+        "per_class": {
+          "product_table": {
+            "instances": 275,
+            "precision_at_50": 1.0,
+            "recall_at_50": 1.0,
+            "ap50": 1.0,
+            "ap50_95": 0.9951174505662909
+          }
+        }
+      },
+      "yolo": {
+        "images": 275,
+        "instances": 275,
+        "precision_at_50": 1.0,
+        "recall_at_50": 1.0,
+        "map50": 1.0,
+        "map50_95": 1.0,
+        "per_class": {
+          "product_table": {
+            "instances": 275,
+            "precision_at_50": 1.0,
+            "recall_at_50": 1.0,
+            "ap50": 1.0,
+            "ap50_95": 1.0
+          }
+        }
+      },
+      "wbf_selected": {
+        "images": 275,
+        "instances": 275,
+        "precision_at_50": 1.0,
+        "recall_at_50": 1.0,
+        "map50": 1.0,
+        "map50_95": 0.9989450945094509,
+        "per_class": {
+          "product_table": {
+            "instances": 275,
+            "precision_at_50": 1.0,
+            "recall_at_50": 1.0,
+            "ap50": 1.0,
+            "ap50_95": 0.9989450945094509
+          }
+        }
+      }
+    }
+  }
+}
